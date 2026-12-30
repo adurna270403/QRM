@@ -1,0 +1,7 @@
+"Modele_Dependance","VaR_95_m3s","VaR_99_m3s","VaR_995_SCR_m3s","ES_99_m3s","ES_995_m3s","Wang_lambda05","Prob_Sup_4000_pct"
+"Independance (Pi)",2805,3416.8,3658.3,3763.3,4000.8,1992.3,0.178
+"Copule de Clayton",2877.1,3505.1,3738.3,3848.1,4087.1,2014.8,0.238
+"Copule Gaussienne",2952.9,3692.5,4008.5,4116.8,4406.6,2033,0.509
+"Copule de Gumbel",2966,3863.5,4260.8,4442.1,4847,2040,0.781
+"Copule Survie de Clayton",3009.3,3922.4,4315.8,4486.4,4870,2044,0.879
+"Comonotonie (Borne sup M)",3285.8,4315,4732.3,4912.9,5328,2125.7,1.657
